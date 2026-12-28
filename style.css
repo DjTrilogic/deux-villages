@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; --fond: #fff3e0; --texte: #2b1a33; --doux: #6d5470; --lien: #8a2a7a; --trait: #e9cfae; }
+@media (prefers-color-scheme: dark) { :root { --fond: #1a1024; --texte: #fff3e0; --doux: #c9b3cc; --lien: #ffc94a; --trait: #43304f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 48px 20px 64px; }
+img { display: block; width: 180px; height: 180px; border-radius: 12px; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 24px 0 8px; text-wrap: balance; }
+h2 { font-size: 1.2rem; margin: 40px 0 8px; }
+a { color: var(--lien); }
+section[lang="en"] { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--trait); }
+footer { margin-top: 48px; color: var(--doux); font-size: .95rem; }
